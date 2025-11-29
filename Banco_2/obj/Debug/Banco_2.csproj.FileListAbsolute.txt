@@ -1,0 +1,136 @@
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\bin\Debug\Banco_2.exe.config
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\bin\Debug\Banco_2.exe
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\bin\Debug\Banco_2.pdb
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.AssemblyReference.cache
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\MainWindow.g.cs
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\App.g.cs
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.cache
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.lref
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\MainWindow.baml
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2.g.resources
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2.Properties.Resources.resources
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.GenerateResource.cache
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CoreCompileInputs.cache
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2.exe
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2.pdb
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ALUMNO\source\repos\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CopyComplete
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\bin\Debug\Banco_2.exe.config
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\bin\Debug\Banco_2.exe
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\bin\Debug\Banco_2.pdb
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.AssemblyReference.cache
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.exe.config
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Añadir_usuario.g.cs
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\MainWindow.g.cs
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\App.g.cs
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.cache
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.lref
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\MainWindow.baml
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Añadir_usuario.baml
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.g.resources
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.Properties.Resources.resources
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.GenerateResource.cache
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CoreCompileInputs.cache
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.Up2Date
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.exe
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Banco_2.pdb
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.g.cs
+C:\Users\Osby\Downloads\Banco_2\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.baml
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\bin\Debug\Banco_2.exe.config
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\bin\Debug\Banco_2.exe
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\bin\Debug\Banco_2.pdb
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.AssemblyReference.cache
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Añadir_usuario.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\MainWindow.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\App.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.cache
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.lref
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Añadir_usuario.baml
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.baml
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\MainWindow.baml
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2.g.resources
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2.Properties.Resources.resources
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.GenerateResource.cache
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CoreCompileInputs.cache
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CopyComplete
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2.exe
+C:\Users\ALUMNO\Downloads\Banco_2 1\Banco_2\Banco_2\obj\Debug\Banco_2.pdb
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\bin\Debug\Banco_2.exe.config
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\bin\Debug\Banco_2.exe
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\bin\Debug\Banco_2.pdb
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.AssemblyReference.cache
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Añadir_usuario.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\MainWindow.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Operaciones.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\App.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.cache
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.lref
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Añadir_usuario.baml
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.baml
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\MainWindow.baml
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Operaciones.baml
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2.g.resources
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2.Properties.Resources.resources
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.GenerateResource.cache
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CoreCompileInputs.cache
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CopyComplete
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2.exe
+C:\Users\ALUMNO\Downloads\Banco_2 2\Banco_2\Banco_2\obj\Debug\Banco_2.pdb
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.AssemblyReference.cache
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.exe.config
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Añadir_usuario.g.cs
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.g.cs
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\MainWindow.g.cs
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Operaciones.g.cs
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\App.g.cs
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.cache
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.lref
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.exe
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.pdb
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\bin\Debug\Banco_2.exe.config
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\bin\Debug\Banco_2.exe
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\bin\Debug\Banco_2.pdb
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Añadir_usuario.baml
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.baml
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\MainWindow.baml
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Operaciones.baml
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.g.resources
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.Properties.Resources.resources
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.GenerateResource.cache
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CoreCompileInputs.cache
+C:\Users\Osby\Downloads\Banco_2 3\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.Up2Date
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.AssemblyReference.cache
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Añadir_usuario.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\MainWindow.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Operaciones.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\App.g.cs
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.cache
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2_MarkupCompile.lref
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2.exe
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2.pdb
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\bin\Debug\Banco_2.exe.config
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\bin\Debug\Banco_2.exe
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\bin\Debug\Banco_2.pdb
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Añadir_usuario.baml
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Añadir_Usuario2.baml
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\MainWindow.baml
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Operaciones.baml
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2.g.resources
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2.Properties.Resources.resources
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.GenerateResource.cache
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CoreCompileInputs.cache
+C:\Users\ALUMNO\Downloads\Banco_2 4\Banco_2\Banco_2\obj\Debug\Banco_2.csproj.CopyComplete

@@ -1,0 +1,67 @@
+﻿<Window x:Class="Banco_2.Añadir_Usuario2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Banco_2"
+        mc:Ignorable="d"
+         Title="Crear Cuenta" 
+        Height="550" 
+        Width="400"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        WindowStyle="SingleBorderWindow"
+        Background="#FF1E3C72">
+    <Grid>
+        <Border CornerRadius="10" 
+                Padding="20" 
+                Width="320" 
+                Height="390"
+                HorizontalAlignment="Center" 
+                VerticalAlignment="Center">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#FFFFD700" Offset="0.0"/>
+                    <GradientStop Color="#FFFAC800" Offset="0.5"/>
+                    <GradientStop Color="#FFB8860B" Offset="1.0"/>
+                </LinearGradientBrush>
+            </Border.Background>
+            <StackPanel>
+                <TextBlock Text="Crear usuario"
+                           FontSize="22" 
+                           FontWeight="Bold"
+                           Foreground="#2A5298"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,20"/>
+                <TextBlock x:Name="txt_info" 
+                           TextWrapping="Wrap"
+                           FontWeight="SemiBold"
+                           Foreground="#2A5298"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,15"
+                           TextAlignment="Center"/>
+                <TextBlock Text="Nombre de usuario o alias" 
+                           Margin="0,0,0,5"/>
+                <TextBox x:Name="txt_usuario" 
+                         Height="30" 
+                         Margin="0,0,0,10"/>
+                <TextBlock Text="Contraseña" 
+                           Margin="0,0,0,5"/>
+                <PasswordBox x:Name="txt_contraseña" 
+                             Height="30" 
+                             Margin="0,0,0,10"/>
+                <TextBlock Text="Confirmar contraseña" 
+                           Margin="0,0,0,5"/>
+                <PasswordBox x:Name="txt_contraseña_Config" 
+                             Height="30" 
+                             Margin="0,0,0,20"/>
+                <Button x:Name="btnRegistrar" Content="Confirmar creación"
+                        Background="#2A5298"
+                        Foreground="White"
+                        FontWeight="Bold"
+                        Height="35"
+                        Click="ConfirmarButton_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

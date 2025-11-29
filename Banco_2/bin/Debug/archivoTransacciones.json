@@ -1,0 +1,302 @@
+[
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 1400.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:00:45.9853396-04:00",
+    "Tipo": "Retiro",
+    "Monto": 100.0,
+    "Descripcion": "Retiro en cajero",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 1400.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:00:50.6254165-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 1400.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:00:52.2177442-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 1400.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:00:53.0570053-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 1400.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:00:53.4810023-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 1400.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:00:54.1136212-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:22.8151477-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:23.4791146-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:23.8546247-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:24.335227-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:24.6785428-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:24.9112364-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:25.5756014-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:25.7912168-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  },
+  {
+    "CuentaOrigen": {
+      "Numero": 1,
+      "Nombres": "Juan",
+      "Ap_Parteno": "Perez",
+      "Ap_Materno": "Silva",
+      "Usuario": "juanp",
+      "Contraseña": "1234",
+      "Docuemnto_ID": 123456,
+      "Saldo": 2300.00,
+      "Correo": "juan.perez@example.com",
+      "FechaNacimiento": "1990-05-12T00:00:00",
+      "Telefono": 69875401
+    },
+    "Fecha": "2025-11-26T09:21:26.0158771-04:00",
+    "Tipo": "Depósito",
+    "Monto": 200.0,
+    "Descripcion": "Depósito en cuenta",
+    "CuentaDestino": null
+  }
+]

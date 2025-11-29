@@ -1,0 +1,11 @@
+[
+  {
+    "$type": "Banco_2.Transaccion, Banco_2",
+    "NumeroCuenta": "CT-1000000001",
+    "Fecha": "2025-11-28T08:26:11.0248776-04:00",
+    "Tipo": "APERTURA",
+    "Monto": 120.0,
+    "Descripcion": "Saldo inicial",
+    "SaldoResultante": 120.0
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "$type": "Banco_2.Cliente, Banco_2",
+    "Numero": 1,
+    "Nombres": "Juan",
+    "Ap_Paterno": "Perez",
+    "Ap_Materno": "Silva",
+    "Usuario": "juanp",
+    "Contraseña": "1234",
+    "Documento_ID": 123455,
+    "Correo": "juan.perez@example.com",
+    "FechaNacimiento": "1990-05-12T00:00:00",
+    "Telefono": 69875401,
+    "Cuentas": []
+  },
+  {
+    "$type": "Banco_2.Cliente, Banco_2",
+    "Numero": 2,
+    "Nombres": "Maria",
+    "Ap_Paterno": "Perez",
+    "Ap_Materno": "Lopez",
+    "Usuario": "marial",
+    "Contraseña": "abcd",
+    "Documento_ID": 123455,
+    "Correo": "maria.lopez@example.com",
+    "FechaNacimiento": "1985-11-24T00:00:00",
+    "Telefono": 78451236,
+    "Cuentas": []
+  },
+  {
+    "$type": "Banco_2.Cliente, Banco_2",
+    "Numero": 3,
+    "Nombres": "Osbal",
+    "Ap_Paterno": "Rami",
+    "Ap_Materno": "Rocha",
+    "Usuario": "Osbal00",
+    "Contraseña": "12345",
+    "Documento_ID": 45784448,
+    "Correo": "Osbal@gmail.com",
+    "FechaNacimiento": "1994-11-08T00:00:00",
+    "Telefono": 48714515,
+    "Cuentas": [
+      {
+        "$type": "Banco_2.CuentaAhorro, Banco_2",
+        "TasaInteresAnual": 0.03,
+        "LimiteRetiroDiario": 1000.0,
+        "Tipo": "CUENTA DE AHORRO",
+        "NumeroCuenta": "CT-1000000001",
+        "Saldo": 0.0,
+        "FechaAper": "2025-11-27T22:45:57.0830134-04:00"
+      }
+    ]
+  },
+  {
+    "$type": "Banco_2.Cliente, Banco_2",
+    "Numero": 4,
+    "Nombres": "Marc",
+    "Ap_Paterno": "Cabr",
+    "Ap_Materno": "Perri",
+    "Usuario": "mar00",
+    "Contraseña": "1234",
+    "Documento_ID": 741171,
+    "Correo": "Mar@gmail.com",
+    "FechaNacimiento": "1994-11-17T00:00:00",
+    "Telefono": 47858554,
+    "Cuentas": [
+      {
+        "$type": "Banco_2.CuentaAhorro, Banco_2",
+        "TasaInteresAnual": 0.03,
+        "LimiteRetiroDiario": 1000.0,
+        "Tipo": "CUENTA DE AHORRO",
+        "NumeroCuenta": "CT-1000000001",
+        "Saldo": 120.0,
+        "FechaAper": "2025-11-28T08:26:11.0248776-04:00"
+      }
+    ]
+  }
+]

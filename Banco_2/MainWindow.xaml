@@ -1,0 +1,86 @@
+﻿<Window x:Class="Banco_2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Banco_2"
+        mc:Ignorable="d"
+        Title="Inicio de sesión" 
+        Height="550" 
+        Width="800"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        WindowStyle="SingleBorderWindow">
+    <Window.Background>
+        <LinearGradientBrush>
+            <GradientStop Color="#FF1E3C72" Offset="0.0"/>
+            <GradientStop Color="#FF2A5298" Offset="1.0"/>
+        </LinearGradientBrush>
+    </Window.Background>
+
+    <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Bienvenido al Banco Y Mi Plata?"
+                       FontSize="36" FontWeight="Bold"
+                       Foreground="White"
+                       TextWrapping="Wrap"
+                       FontFamily="Sans Serif Collection"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,20"/>
+            <Border CornerRadius="10" 
+                    Padding="30" 
+                    Width="400" 
+                    Height="330">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#FFFFD700" Offset="0.0"/>
+                        <GradientStop Color="#FFFAC800" Offset="0.5"/>
+                        <GradientStop Color="#FFB8860B" Offset="1.0"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+                <StackPanel VerticalAlignment="Center" 
+                            HorizontalAlignment="Center">
+                    <TextBlock Text="Inicio de sesión"
+                               FontSize="22" 
+                               FontWeight="Bold"
+                               Foreground="#2A5298"
+                               HorizontalAlignment="Center"
+                               Margin="0,0,0,20"/>
+                    <TextBlock Text="Usuario:" 
+                               Margin="0,0,0,5"/>
+                    <TextBox x:Name="TXTUsuario" Height="30" 
+                             Margin="0,0,0,15"/>
+                    <TextBlock Text="Contraseña:" 
+                               Margin="0,0,0,5"/>
+                    <PasswordBox x:Name="txtContra" Height="30" 
+                                 Margin="0,0,0,20"/>
+                    <Button Content="Ingresar" 
+                            Width="350" 
+                            Margin="5"
+                            Background="#2A5298" 
+                            Foreground="White"
+                            Click="Button_Click"/>
+                    <StackPanel Orientation="Horizontal" 
+                                HorizontalAlignment="Center" 
+                                Margin="0,10,0,0">
+                        <Label Content="¿No tienes cuenta?" 
+                               Foreground="Black" 
+                               VerticalAlignment="Center"/>
+                        <Button x:Name="btn_Crear" Content="Crear cuenta" 
+                                Width="220" 
+                                Margin="5"
+                                Background="#FFD700" 
+                                Foreground="Black" Click="btn_Crear_Click"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </Grid>
+
+    <!--<Grid>
+        <TextBox x:Name="TXTUsuario" HorizontalAlignment="Left" Height="22" Margin="78,6,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="162,128,0,0" VerticalAlignment="Top" Width="74" Click="Button_Click"/>
+        <TextBox x:Name="txtContra" HorizontalAlignment="Left" Height="22" Margin="78,56,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="199,185,0,0" VerticalAlignment="Top" Height="32" Width="126" Click="Button_Click_1"/>
+    </Grid>-->
+</Window>
